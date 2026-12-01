@@ -37,6 +37,7 @@ Play Suika Game (Watermelon Game) online for free! Drop and merge juicy fruits t
 - **Monkey Mart - Play Free Online on Suika Game Online**: https://suika-game-online.github.io/game/monkey-mart
 - **Poor Bunny - Play Free Online on Suika Game Online**: https://suika-game-online.github.io/game/poor-bunny
 - **Ragdoll Hit - Play Free Online on Suika Game Online**: https://suika-game-online.github.io/game/ragdoll-hit
+- **Rune Rise - Play Free Online**: https://suika-game-online.github.io/game/rune-rise
 - **Scooby Doo Creepy Run - Play Free Online on Suika Game Online**: https://suika-game-online.github.io/game/scooby-doo-creepy-run
 - **Sky Dart - Play Free Online on Suika Game Online**: https://suika-game-online.github.io/game/sky-dart
 - **Soyjak Siege - Play Free Online on Suika Game Online**: https://suika-game-online.github.io/game/soyjak-siege
