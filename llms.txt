@@ -15,6 +15,7 @@ Play Suika Game (Watermelon Game) online for free! Drop and merge juicy fruits t
 - **Boba Tea Merge - Play Free Online**: https://suika-game-online.github.io/game/boba-tea-merge
 - **Bottle Hop - Play Free Online on Suika Game Online**: https://suika-game-online.github.io/game/bottle-hop
 - **Brainrot Park - Play Free Online on Suika Game Online**: https://suika-game-online.github.io/game/brainrot-park
+- **Build It Up - Play Free Online**: https://suika-game-online.github.io/game/build-it-up
 - **Cheat or Repeat - Play Free Online on Suika Game Online**: https://suika-game-online.github.io/game/cheat-or-repeat
 - **Christmas 2048 - Play Free Online**: https://suika-game-online.github.io/game/christmas-2048
 - **Cookie Clicker - Play Free Online on Suika Game Online**: https://suika-game-online.github.io/game/cookie-clicker
